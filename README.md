@@ -20,6 +20,16 @@
 - [구현 보고서 PDF](docs/report.pdf)
 - [테스트 증거](docs/evidence/)
 
+## 실행 화면
+
+| 글 작성 성공 (201 Created) | 토큰 만료 후 화면 |
+|---|---|
+| ![글 작성 성공](docs/evidence/T05.png) | ![토큰 만료](docs/evidence/T10_2_browser_screen.png) |
+
+- 왼쪽: 로그인한 사용자가 글을 등록하면 201 Created와 새 글 주소(Location)가 반환됩니다.
+- 오른쪽: 토큰이 만료된 뒤 요청하면 401 TOKEN_EXPIRED가 반환되고, 화면에 다시 로그인하라는 안내가 나타납니다.
+- 전체 테스트 화면(T01~T17)은 [docs/evidence](docs/evidence/)에서 볼 수 있습니다.
+
 ## 프로젝트 구조
 
 ```text
