@@ -19,6 +19,8 @@
 
 - [구현 보고서 PDF](docs/report.pdf)
 - [테스트 증거](docs/evidence/)
+- [테스트 리포트: 작성자 권한과 토큰 검증](docs/reports/test_report_auth.md)
+- [버그 리포트: 서버 재빌드 시 실행 파일 교체 실패](docs/reports/bug_report_build.md)
 
 ## 실행 화면
 
